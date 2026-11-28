@@ -1,7 +1,7 @@
 {
   "source_root": "private Bible archive",
-  "source_count": 236,
-  "published_count": 235,
+  "source_count": 237,
+  "published_count": 236,
   "omitted": [
     {
       "source_file": "John/2026-04-30-john-1.md",
@@ -956,6 +956,10 @@
     {
       "source_file": "2Timothy/2026-11-28-second-timothy-2.md",
       "source_sha256": "46e590ad811c1969f78b7581d733dee0425f1ef9186f6a51dea459100030f921"
+    },
+    {
+      "source_file": "2Timothy/2026-11-29-second-timothy-3.md",
+      "source_sha256": "154379f7976c235b08f40b92694ede7c3c1267af324ba7756d9ee41cfe276d31"
     }
   ],
   "published_files": [
@@ -2837,6 +2841,14 @@
       "book_slug": "second-timothy",
       "chapter": 2,
       "date": "2026-11-28",
+      "series_id": "second-timothy-2026-s1"
+    },
+    {
+      "source_file": "2Timothy/2026-11-29-second-timothy-3.md",
+      "public_file": "_studies/2026-11-29-second-timothy-3.md",
+      "book_slug": "second-timothy",
+      "chapter": 3,
+      "date": "2026-11-29",
       "series_id": "second-timothy-2026-s1"
     }
   ]
