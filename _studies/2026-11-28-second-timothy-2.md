@@ -10,9 +10,9 @@ expected_chapters: 4
 series: "디모데후서 첫 번째 읽기"
 series_id: "second-timothy-2026-s1"
 series_number: 1
-series_complete: false
+series_complete: true
 series_closed: false
-series_missing: [4]
+series_missing: []
 passage: "디모데후서 2장"
 summary: "갇힌 바울은 디모데에게 부활하신 그리스도의 은혜로 강해져, 매이지 않는 복음을 믿을 만한 사람들에게 맡기고 고난과 논쟁 속에서도 진리를 바르게 가르치며 사람을 온유하게 대하라고 권한다."
 book_url: "/books/second-timothy/"

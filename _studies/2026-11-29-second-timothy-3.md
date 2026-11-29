@@ -10,17 +10,17 @@ expected_chapters: 4
 series: "디모데후서 첫 번째 읽기"
 series_id: "second-timothy-2026-s1"
 series_number: 1
-series_complete: false
+series_complete: true
 series_closed: false
-series_missing: [4]
+series_missing: []
 passage: "디모데후서 3장"
 summary: "바울은 디모데에게 경건을 내세우면서도 사람을 속이는 이들에게서 돌아서고, 박해 속에서도 자신이 배운 복음에 머물며, 그리스도를 믿어 구원에 이르는 지혜를 주는 성경으로 모든 선한 일을 할 준비를 갖추라고 권한다."
 book_url: "/books/second-timothy/"
 public: true
 previous_chapter: 2
 previous_url: "/studies/2026-11-28-second-timothy-2/"
-series_end: true
-series_end_label: "현재까지 기록"
+next_chapter: 4
+next_url: "/studies/2026-11-30-second-timothy-4/"
 ---
 ## 1. 오늘의 본문
 
