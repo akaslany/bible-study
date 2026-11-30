@@ -206,5 +206,18 @@
     "status": "완독",
     "url": "/books/second-timothy/",
     "latest_chapter": 4
+  },
+  {
+    "name": "디도서",
+    "slug": "titus",
+    "en": "TITUS",
+    "description": "하나님의 은혜가 교회와 일상에서 선한 행실로 이어지는 길",
+    "expected_chapters": 3,
+    "records": 0,
+    "series_count": 0,
+    "complete_series": 0,
+    "status": "준비 중",
+    "url": "/books/titus/",
+    "latest_chapter": 0
   }
 ]
