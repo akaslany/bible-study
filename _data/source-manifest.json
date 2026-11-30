@@ -1,7 +1,7 @@
 {
   "source_root": "private Bible archive",
-  "source_count": 238,
-  "published_count": 237,
+  "source_count": 239,
+  "published_count": 238,
   "omitted": [
     {
       "source_file": "John/2026-04-30-john-1.md",
@@ -964,6 +964,10 @@
     {
       "source_file": "2Timothy/2026-11-30-second-timothy-4.md",
       "source_sha256": "4e049856d95fde28e07bb3172b06543bad1d9b527a3b3ea93f6d316f36716df6"
+    },
+    {
+      "source_file": "Titus/2026-12-01-titus-1.md",
+      "source_sha256": "4166e3234aae8d1cf80fb5e3cc6437ec07605850e6af93b54c4b4879315e14be"
     }
   ],
   "published_files": [
@@ -2862,6 +2866,14 @@
       "chapter": 4,
       "date": "2026-11-30",
       "series_id": "second-timothy-2026-s1"
+    },
+    {
+      "source_file": "Titus/2026-12-01-titus-1.md",
+      "public_file": "_studies/2026-12-01-titus-1.md",
+      "book_slug": "titus",
+      "chapter": 1,
+      "date": "2026-12-01",
+      "series_id": "titus-2026-s1"
     }
   ]
 }
