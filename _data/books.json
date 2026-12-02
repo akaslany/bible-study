@@ -213,11 +213,11 @@
     "en": "TITUS",
     "description": "하나님의 은혜가 교회와 일상에서 선한 행실로 이어지는 길",
     "expected_chapters": 3,
-    "records": 2,
+    "records": 3,
     "series_count": 1,
-    "complete_series": 0,
-    "status": "진행 중 · 2 / 3장",
+    "complete_series": 1,
+    "status": "완독",
     "url": "/books/titus/",
-    "latest_chapter": 2
+    "latest_chapter": 3
   }
 ]
