@@ -226,11 +226,11 @@
     "en": "PHILEMON",
     "description": "오네시모를 형제로 맞으라는 부탁에 담긴 복음과 화해",
     "expected_chapters": 1,
-    "records": 0,
-    "series_count": 0,
-    "complete_series": 0,
-    "status": "준비 중",
+    "records": 1,
+    "series_count": 1,
+    "complete_series": 1,
+    "status": "완독",
     "url": "/books/philemon/",
-    "latest_chapter": 0
+    "latest_chapter": 1
   }
 ]

@@ -1,7 +1,7 @@
 {
   "source_root": "private Bible archive",
-  "source_count": 241,
-  "published_count": 240,
+  "source_count": 242,
+  "published_count": 241,
   "omitted": [
     {
       "source_file": "John/2026-04-30-john-1.md",
@@ -976,6 +976,10 @@
     {
       "source_file": "Titus/2026-12-03-titus-3.md",
       "source_sha256": "5d47c1f351a7a05706905532f9b1c914c8365052b7d6e2d788e6e75059ca4b29"
+    },
+    {
+      "source_file": "Philemon/2026-12-04-philemon-1.md",
+      "source_sha256": "d2e4e077af024e3aff3ff40de9d67cf1263304be16395a648ef20fe4c1beaec3"
     }
   ],
   "published_files": [
@@ -2898,6 +2902,14 @@
       "chapter": 3,
       "date": "2026-12-03",
       "series_id": "titus-2026-s1"
+    },
+    {
+      "source_file": "Philemon/2026-12-04-philemon-1.md",
+      "public_file": "_studies/2026-12-04-philemon-1.md",
+      "book_slug": "philemon",
+      "chapter": 1,
+      "date": "2026-12-04",
+      "series_id": "philemon-2026-s1"
     }
   ]
 }
