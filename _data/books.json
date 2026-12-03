@@ -219,5 +219,18 @@
     "status": "완독",
     "url": "/books/titus/",
     "latest_chapter": 3
+  },
+  {
+    "name": "빌레몬서",
+    "slug": "philemon",
+    "en": "PHILEMON",
+    "description": "오네시모를 형제로 맞으라는 부탁에 담긴 복음과 화해",
+    "expected_chapters": 1,
+    "records": 0,
+    "series_count": 0,
+    "complete_series": 0,
+    "status": "준비 중",
+    "url": "/books/philemon/",
+    "latest_chapter": 0
   }
 ]

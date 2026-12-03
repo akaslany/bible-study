@@ -23,9 +23,10 @@ BOOKS={
  "1Timothy":{"slug":"first-timothy","ko":"디모데전서","en":"1 TIMOTHY","chapters":6,"description":"건전한 교훈과 교회의 질서, 경건에 이르는 신앙의 훈련"},
  "2Timothy":{"slug":"second-timothy","ko":"디모데후서","en":"2 TIMOTHY","chapters":4,"description":"고난 속에서 복음을 지키고 맡은 말씀을 다음 사람에게 전하는 신실함"},
  "Titus":{"slug":"titus","ko":"디도서","en":"TITUS","chapters":3,"description":"하나님의 은혜가 교회와 일상에서 선한 행실로 이어지는 길"},
+ "Philemon":{"slug":"philemon","ko":"빌레몬서","en":"PHILEMON","chapters":1,"description":"오네시모를 형제로 맞으라는 부탁에 담긴 복음과 화해"},
 }
 SECTION_TERMS={1:"오늘의 본문",2:"핵심 구절",3:"구조 분석",4:"해석",5:"삶 적용",6:"묵상/기도",7:"한눈에 보는 요약"}
-AUTOMATION_LINES=("저장 파일명:","다음에는 성경 어느 장을 읽을까요?","까지 완료했습니다. 다음에는 성경 어느 장을 읽을까요?","디모데후서 4장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","디도서 3장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?")
+AUTOMATION_LINES=("저장 파일명:","다음에는 성경 어느 장을 읽을까요?","까지 완료했습니다. 다음에는 성경 어느 장을 읽을까요?","디모데후서 4장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","디도서 3장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","빌레몬서 1장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?")
 
 
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
