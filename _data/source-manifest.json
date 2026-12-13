@@ -1,7 +1,7 @@
 {
   "source_root": "private Bible archive",
-  "source_count": 242,
-  "published_count": 241,
+  "source_count": 243,
+  "published_count": 242,
   "omitted": [
     {
       "source_file": "John/2026-04-30-john-1.md",
@@ -980,6 +980,10 @@
     {
       "source_file": "Philemon/2026-12-04-philemon-1.md",
       "source_sha256": "d2e4e077af024e3aff3ff40de9d67cf1263304be16395a648ef20fe4c1beaec3"
+    },
+    {
+      "source_file": "Hebrews/2026-12-14-hebrews-1.md",
+      "source_sha256": "fa9406c70d8db6e2545f457d2018fd0ec1b5ca2dfc822efdf1b7bc9a4df36367"
     }
   ],
   "published_files": [
@@ -2910,6 +2914,14 @@
       "chapter": 1,
       "date": "2026-12-04",
       "series_id": "philemon-2026-s1"
+    },
+    {
+      "source_file": "Hebrews/2026-12-14-hebrews-1.md",
+      "public_file": "_studies/2026-12-14-hebrews-1.md",
+      "book_slug": "hebrews",
+      "chapter": 1,
+      "date": "2026-12-14",
+      "series_id": "hebrews-2026-s1"
     }
   ]
 }
