@@ -245,5 +245,18 @@
     "status": "완독",
     "url": "/books/hebrews/",
     "latest_chapter": 13
+  },
+  {
+    "name": "야고보서",
+    "slug": "james",
+    "en": "JAMES",
+    "description": "시험 중의 지혜와 행함 있는 믿음, 절제된 말과 인내와 기도를 배우는 길",
+    "expected_chapters": 5,
+    "records": 0,
+    "series_count": 0,
+    "complete_series": 0,
+    "status": "준비 중",
+    "url": "/books/james/",
+    "latest_chapter": 0
   }
 ]
