@@ -252,11 +252,11 @@
     "en": "JAMES",
     "description": "시험 중의 지혜와 행함 있는 믿음, 절제된 말과 인내와 기도를 배우는 길",
     "expected_chapters": 5,
-    "records": 0,
-    "series_count": 0,
+    "records": 1,
+    "series_count": 1,
     "complete_series": 0,
-    "status": "준비 중",
+    "status": "진행 중 · 1 / 5장",
     "url": "/books/james/",
-    "latest_chapter": 0
+    "latest_chapter": 1
   }
 ]
