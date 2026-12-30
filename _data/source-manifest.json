@@ -1,7 +1,7 @@
 {
   "source_root": "private Bible archive",
-  "source_count": 259,
-  "published_count": 258,
+  "source_count": 260,
+  "published_count": 259,
   "omitted": [
     {
       "source_file": "John/2026-04-30-john-1.md",
@@ -1048,6 +1048,10 @@
     {
       "source_file": "James/2026-12-30-james-4.md",
       "source_sha256": "6ff71cc4cf50332aab9bb2ef57536105bf69bc83fc1afd490f84f94b2a59b119"
+    },
+    {
+      "source_file": "James/2026-12-31-james-5.md",
+      "source_sha256": "bdcce895cff2d67f8df67c84ab608f4fb97ae86efbc859430e2f0aa4ef57e9a3"
     }
   ],
   "published_files": [
@@ -3113,6 +3117,14 @@
       "book_slug": "james",
       "chapter": 4,
       "date": "2026-12-30",
+      "series_id": "james-2026-s1"
+    },
+    {
+      "source_file": "James/2026-12-31-james-5.md",
+      "public_file": "_studies/2026-12-31-james-5.md",
+      "book_slug": "james",
+      "chapter": 5,
+      "date": "2026-12-31",
       "series_id": "james-2026-s1"
     }
   ]

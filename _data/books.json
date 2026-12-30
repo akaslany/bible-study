@@ -252,11 +252,24 @@
     "en": "JAMES",
     "description": "시험 중의 지혜와 행함 있는 믿음, 절제된 말과 인내와 기도를 배우는 길",
     "expected_chapters": 5,
-    "records": 4,
+    "records": 5,
     "series_count": 1,
-    "complete_series": 0,
-    "status": "진행 중 · 4 / 5장",
+    "complete_series": 1,
+    "status": "완독",
     "url": "/books/james/",
-    "latest_chapter": 4
+    "latest_chapter": 5
+  },
+  {
+    "name": "베드로전서",
+    "slug": "first-peter",
+    "en": "1 PETER",
+    "description": "고난 속에서도 부활의 산 소망을 붙들고 서로 사랑하며 살아가는 길",
+    "expected_chapters": 5,
+    "records": 0,
+    "series_count": 0,
+    "complete_series": 0,
+    "status": "준비 중",
+    "url": "/books/first-peter/",
+    "latest_chapter": 0
   }
 ]

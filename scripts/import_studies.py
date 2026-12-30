@@ -26,9 +26,10 @@ BOOKS={
  "Philemon":{"slug":"philemon","ko":"빌레몬서","en":"PHILEMON","chapters":1,"description":"오네시모를 형제로 맞으라는 부탁에 담긴 복음과 화해"},
  "Hebrews":{"slug":"hebrews","ko":"히브리서","en":"HEBREWS","chapters":13,"description":"천사와 모세와 옛 언약을 넘어 영원한 대제사장이신 예수 그리스도를 끝까지 붙드는 믿음"},
  "James":{"slug":"james","ko":"야고보서","en":"JAMES","chapters":5,"description":"시험 중의 지혜와 행함 있는 믿음, 절제된 말과 인내와 기도를 배우는 길"},
+ "1Peter":{"slug":"first-peter","ko":"베드로전서","en":"1 PETER","chapters":5,"description":"고난 속에서도 부활의 산 소망을 붙들고 서로 사랑하며 살아가는 길"},
 }
 SECTION_TERMS={1:"오늘의 본문",2:"핵심 구절",3:"구조 분석",4:"해석",5:"삶 적용",6:"묵상/기도",7:"한눈에 보는 요약"}
-AUTOMATION_LINES=("저장 파일명:","다음에는 성경 어느 장을 읽을까요?","까지 완료했습니다. 다음에는 성경 어느 장을 읽을까요?","디모데후서 4장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","디도서 3장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","빌레몬서 1장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","히브리서 13장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","야고보서 5장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?")
+AUTOMATION_LINES=("저장 파일명:","다음에는 성경 어느 장을 읽을까요?","까지 완료했습니다. 다음에는 성경 어느 장을 읽을까요?","디모데후서 4장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","디도서 3장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","빌레몬서 1장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","히브리서 13장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","야고보서 5장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?","베드로전서 5장까지 완료했습니다. 다음에는 성경 어느 책을 읽을까요?")
 
 
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -133,7 +134,7 @@ def main():
   if cur:series.append(cur)
   for num,group in enumerate(series,1):
    chapters=[x['chapter'] for x in group];complete=chapters==list(range(1,cfg['chapters']+1));missing=sorted(set(range(1,cfg['chapters']+1))-set(chapters))
-   sid=f"{cfg['slug']}-2026-s{num}";label=f"{cfg['ko']} {ordinal(num)} 읽기"
+   sid=f"{cfg['slug']}-{'2027' if folder=='1Peter' else '2026'}-s{num}";label=f"{cfg['ko']} {ordinal(num)} 읽기"
    for idx,item in enumerate(group):
     item.update(series_id=sid,series=label,series_number=num,series_complete=complete,series_closed=num<len(series),series_missing=missing,previous=group[idx-1] if idx else None,next=group[idx+1] if idx+1<len(group) else None)
  args.output.mkdir(parents=True,exist_ok=True)
