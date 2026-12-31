@@ -265,11 +265,11 @@
     "en": "1 PETER",
     "description": "고난 속에서도 부활의 산 소망을 붙들고 서로 사랑하며 살아가는 길",
     "expected_chapters": 5,
-    "records": 0,
-    "series_count": 0,
+    "records": 1,
+    "series_count": 1,
     "complete_series": 0,
-    "status": "준비 중",
+    "status": "진행 중 · 1 / 5장",
     "url": "/books/first-peter/",
-    "latest_chapter": 0
+    "latest_chapter": 1
   }
 ]

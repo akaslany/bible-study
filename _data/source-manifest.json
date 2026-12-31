@@ -1,7 +1,7 @@
 {
   "source_root": "private Bible archive",
-  "source_count": 260,
-  "published_count": 259,
+  "source_count": 261,
+  "published_count": 260,
   "omitted": [
     {
       "source_file": "John/2026-04-30-john-1.md",
@@ -1052,6 +1052,10 @@
     {
       "source_file": "James/2026-12-31-james-5.md",
       "source_sha256": "bdcce895cff2d67f8df67c84ab608f4fb97ae86efbc859430e2f0aa4ef57e9a3"
+    },
+    {
+      "source_file": "1Peter/2027-01-01-first-peter-1.md",
+      "source_sha256": "17fdd293a596d12b07f6b6e37985f4ad806ed5c254b7989a108fc4c0cfa4a768"
     }
   ],
   "published_files": [
@@ -3126,6 +3130,14 @@
       "chapter": 5,
       "date": "2026-12-31",
       "series_id": "james-2026-s1"
+    },
+    {
+      "source_file": "1Peter/2027-01-01-first-peter-1.md",
+      "public_file": "_studies/2027-01-01-first-peter-1.md",
+      "book_slug": "first-peter",
+      "chapter": 1,
+      "date": "2027-01-01",
+      "series_id": "first-peter-2027-s1"
     }
   ]
 }
