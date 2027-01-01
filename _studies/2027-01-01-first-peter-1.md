@@ -12,13 +12,13 @@ series_id: "first-peter-2027-s1"
 series_number: 1
 series_complete: false
 series_closed: false
-series_missing: [2, 3, 4, 5]
+series_missing: [3, 4, 5]
 passage: "베드로전서 1장"
 summary: "하나님은 흩어진 나그네를 예수 그리스도의 부활로 거듭나게 하여 산 소망을 주시고, 시련 가운데서도 그 소망을 따라 거룩하게 살아가며 서로를 진실하게 사랑하도록 부르신다."
 book_url: "/books/first-peter/"
 public: true
-series_end: true
-series_end_label: "현재까지 기록"
+next_chapter: 2
+next_url: "/studies/2027-01-02-first-peter-2/"
 ---
 ## 1. 오늘의 본문
 
